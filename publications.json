@@ -1,0 +1,148 @@
+[
+  {
+    "title": "Revision-Based Learning from Interactive Experience and Feedback",
+    "authors": [
+      "Jiawen Li",
+      "Chenming Ge",
+      "Alice Gao",
+      "Rishab Vempati",
+      "Yi-Hao Peng",
+      "Jason Wu"
+    ],
+    "venue": "",
+    "location": "",
+    "date": "2026",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2610.26636"
+    },
+    "selected": true,
+    "scholar_id": "Tyk-4Ss8FVUC"
+  },
+  {
+    "title": "Don't look at the camera: Achieving perceived eye contact in remote video communication",
+    "authors": [
+      "A Gao",
+      "S Jayakumar",
+      "M Maniglia",
+      "B Curless",
+      "I Kemelmacher-Shlizerman",
+      "..."
+    ],
+    "venue": "Journal of Vision 25 (11), 8-8",
+    "location": "",
+    "date": "2025",
+    "links": {
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=RPiHhPoAAAAJ:2osOgNQ5qMEC"
+    },
+    "selected": false,
+    "scholar_id": "2osOgNQ5qMEC"
+  },
+  {
+    "title": "Risks and NLP design: A case study on procedural document QA",
+    "authors": [
+      "N Haduong",
+      "A Gao",
+      "NA Smith"
+    ],
+    "venue": "Findings of the Association for Computational Linguistics: ACL 2023, 1248-1269",
+    "location": "",
+    "date": "2023",
+    "links": {
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=RPiHhPoAAAAJ:u5HHmVD_uO8C"
+    },
+    "selected": false,
+    "scholar_id": "u5HHmVD_uO8C"
+  },
+  {
+    "title": "Towards semantically aware word cloud shape generation",
+    "authors": [
+      "KJK Feng",
+      "A Gao",
+      "JS Karras"
+    ],
+    "venue": "Adjunct Proceedings of the 35th Annual ACM Symposium on User Interface …",
+    "location": "",
+    "date": "2022",
+    "links": {
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=RPiHhPoAAAAJ:u-x6o8ySG0sC"
+    },
+    "selected": false,
+    "scholar_id": "u-x6o8ySG0sC"
+  },
+  {
+    "title": "Training Computer Use Agents to Assess the Usability of Graphical User Interfaces",
+    "authors": [
+      "Alice Gao",
+      "Weixi Tong",
+      "Rishab Vempati",
+      "Katharina Reinecke",
+      "R. Benjamin Shapiro",
+      "Tianyi Zhang",
+      "Jason Wu"
+    ],
+    "venue": "",
+    "location": "",
+    "date": "April 2026",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2604.26020"
+    },
+    "selected": true,
+    "scholar_id": "IjCSPb-OGe4C"
+  },
+  {
+    "title": "Framing an AI with Values Reduces AI Reliance in AI-supported Writing Tasks",
+    "authors": [
+      "Alice Gao",
+      "Andrew N. Meltzoff",
+      "Maarten Sap",
+      "Katharina Reinecke"
+    ],
+    "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT ’26)",
+    "location": "Montreal, QC, Canada",
+    "date": "June 2026",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3805689.3812369",
+      "arXiv": "https://arxiv.org/abs/2605.20512"
+    },
+    "selected": true,
+    "scholar_id": "zYLM7Y9cAGgC"
+  },
+  {
+    "title": "Regulating AI: Where U.S. State Policy and HCI (Mis)align",
+    "authors": [
+      "Nino Migineishvili",
+      "Alice Gao",
+      "Adinawa Adjagbodjou",
+      "Dhanaraj Thakur",
+      "René Just",
+      "Katharina Reinecke"
+    ],
+    "venue": "ACM Conference on Human Factors in Computing Systems (CHI ’26)",
+    "location": "Barcelona, Spain",
+    "date": "April 2026",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3772318.3791424"
+    },
+    "selected": true,
+    "scholar_id": "UeHWp8X0CEIC"
+  },
+  {
+    "title": "Interrogating Design Homogenization in Web Vibe Coding",
+    "authors": [
+      "Donghoon Shin",
+      "Alice Gao",
+      "Rock Pang",
+      "Jaewook Lee",
+      "Katharina Reinecke",
+      "Emily Tseng"
+    ],
+    "venue": "",
+    "location": "",
+    "date": "March 2026",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2603.13036"
+    },
+    "selected": true,
+    "scholar_id": "qjMakFHDy7sC"
+  }
+]

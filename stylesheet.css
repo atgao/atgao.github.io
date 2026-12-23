@@ -129,3 +129,33 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
+
+.pub-link {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 8px;
+  border: 1px solid #1772d0;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.pub-link:focus,
+.pub-link:hover {
+  background-color: #1772d0;
+  color: #fff;
+}
+
+.icon-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icon-links svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
